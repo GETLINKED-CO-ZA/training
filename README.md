@@ -1,0 +1,5 @@
+# LINK Sales Agent Training sign-up
+1. Upload this folder to a new GitHub repo and import it in Vercel.
+2. Environment variables: `BREVO_API_KEY`, `BREVO_SENDER_EMAIL` (verified in Brevo). Optional: `NOTIFY_EMAIL` (default founder@getlinked.co.za).
+3. Redeploy, then send yourself a test.
+4. Video: add it to the top folder as `header.mp4` (16:9, under 10 MB).
